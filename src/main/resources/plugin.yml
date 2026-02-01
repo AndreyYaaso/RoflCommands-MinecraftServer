@@ -1,0 +1,23 @@
+name: roflcommands
+version: '1.0-SNAPSHOT'
+main: yasosu.untitled1.Untitled1
+api-version: '1.21'
+commands:
+  spit:
+    usage: /spit
+
+  pee:
+    usage: /pee
+
+  poop:
+    usage: /poop
+
+  fap:
+    usage: /fap
+
+  sex:
+    usage: /sex
+  yescommand:
+    usage: /yescommand
+  nocommand:
+    usage: /nocommand

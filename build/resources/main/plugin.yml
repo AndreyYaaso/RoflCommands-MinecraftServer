@@ -1,0 +1,26 @@
+name: roflexample
+version: '1.0-SNAPSHOT'
+main: yasosu.untitled1.Untitled1
+api-version: '1.21'
+commands:
+  spit:
+    usage: /spit
+    description: Spit in someone
+
+  pee:
+    usage: /pee
+
+  poop:
+    usage: /poop
+
+  fap:
+    usage: /fap
+
+  sex:
+    usage: /sex
+  yescommand:
+    description: Внутренняя команда для согласия
+    usage: /yescommand
+  nocommand:
+    description: Внутренняя команда для отказа
+    usage: /nocommand
