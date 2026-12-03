@@ -10,6 +10,3 @@ Version - 1.21.11
 
 ## poop
 ![ezgif-14cb71c135bd0e1a](https://github.com/user-attachments/assets/6f686a2a-9eae-423e-9b5b-fb02a75472a9)
-
-## fap
-![ezgif-1aa6ed5c650973a4](https://github.com/user-attachments/assets/96d779f7-2117-44fe-a8bd-4efb31065c4e)
