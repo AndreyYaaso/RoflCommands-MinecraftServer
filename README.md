@@ -13,6 +13,3 @@ Version - 1.21.11
 
 ## fap
 ![ezgif-1aa6ed5c650973a4](https://github.com/user-attachments/assets/96d779f7-2117-44fe-a8bd-4efb31065c4e)
-
-## sex 
-![ezgif-14d457cba78a3311](https://github.com/user-attachments/assets/b32c38e4-a094-474e-b447-b20ece01a896)
